@@ -1,0 +1,30 @@
+.color_blue{
+    color:blue
+}
+.color_red{
+    color:red
+}
+.color_green{
+    color:green
+}
+.backcolor_aqua{
+    background-color: aqua;
+}
+.image{
+    height: 100px;
+    width: 150pX;
+}
+.border{
+    border: solid;
+    border-width:500;
+    border-color: antiquewhite;
+    background-color: blanchedalmond;
+
+
+    
+    text-align: justify;
+    text-align: if();
+    padding: 50px;
+    margin: 20px;
+}
+

@@ -1,0 +1,27 @@
+body{
+    background: lightgreen url("https://wallpapercave.com/uwp/uwp3550993.jpeg") no-repeat center/cover;
+    color:green;
+  
+}
+.color_black{
+    color: black;
+}
+
+   
+.cmg{
+    text-align: center;
+    font-size: 50px;
+    margin: 375px;;
+}
+
+.soon{
+    text-align: center;
+    font-size:25px;
+    
+}
+
+.color_yellow{
+    color: yellowgreen;
+    background-color: black;
+    display: inline-block;
+}
