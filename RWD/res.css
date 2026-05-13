@@ -1,0 +1,46 @@
+/* @media print{
+   h1{
+    color:red;
+   } 
+
+} */
+
+
+/* @media (max-Width:500px) and (max-Width:600px){ */
+    /* h1{
+        color:red;
+    }
+} */
+
+.container{
+    /* border-radius:50%; */
+    border:3px solid black; 
+    display:flex;
+    display:grid;
+    flex-wrap: wrap;
+    
+}
+
+.container .box{
+    border:2px solid red;
+    min-height: 100px;
+    width:400px;
+}
+
+@media(max-width:836px){
+    .container{
+        flex-direction: column;
+    }
+}
+/* 
+
+@media(max-width:830px){
+    .container{
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+@media (max-width: 579px) {
+    .container {
+        grid-template-columns: 1fr 1fr;
+    }
+}  */
