@@ -8,14 +8,14 @@
 
 
 
-var year=2200;
-if (year%4===0){
-    if (year%400===0){
-        console.log(" sanctury looop year")
-    }else{
-        console.log("LOOOp year")
-    }
+// var year=2200;
+// if (year%4===0){
+//     if (year%400===0){
+//         console.log(" sanctury looop year")
+//     }else{
+//         console.log("LOOOp year")
+//     }
     
 
-}
+// }
     
